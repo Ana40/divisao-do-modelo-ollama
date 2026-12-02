@@ -31,3 +31,8 @@ Se a empresa restringir scripts ou os endereços de download do GitHub, peça ao
 Baixe todos os arquivos `qwen2.5-coder-14b-ollama.7z.001` até `.450` da Release para a mesma pasta, mantendo os nomes. Não use “Source code (zip)” para obter o modelo: esse ZIP contém somente os arquivos pequenos do repositório.
 
 Os volumes de 20 MB formam um conjunto independente: não misture com os volumes anteriores de 500 MB.
+
+
+## Instalador do Ollama para Windows
+
+O instalador oficial v0.40.19 tambem esta disponivel em 98 partes de ate 20 MB, em uma Release separada. Veja [as instrucoes de instalacao](INSTALAR-OLLAMA.md).
